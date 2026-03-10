@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RNG</title>
+</head>
+<body>
+    <h2>adivinhe o número (1 a 10)</h2>
+
+    <input type="number" id="palpite">
+    <button onclick="RNG()">tentar</button>
+
+    <p id="mensagem"></p>
+
+    <script>
+        let numeroSecreto = Math.floor(Math.random()*10) + 1;
+        let tentativas = 0;
+
+        function RNG() {
+
+            let palpite = Number(document.getElementById("palpite").value);
+            tentativas ++;
+
+            if(palpite === numeroSecreto){
+                document.getElementById("mensagem").innerText = "boa meu garotão" + tentativas + "tentativas!";
+
+
+            } else {
+                document.getElementById("mensagem").innerText ="bobao você é ruim vai tentar denovo perdedor";
+     }
+
+        }
+
+
+    </script>
+
+</body>
+</html> 
